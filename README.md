@@ -1,5 +1,7 @@
 # Appointment Booking System
 
+> Built while following [Build an Appointment Booking System With Inertia](https://codecourse.com/courses/build-a-booking-system-with-inertia) by Codecourse, as a learning project.
+
 A full-stack appointment scheduling platform built with Laravel, Inertia.js, and Vue. Supports multi-employee, multi-service scheduling with real-time slot availability checking.
 
 ## Features
