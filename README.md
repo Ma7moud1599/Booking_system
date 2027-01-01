@@ -8,7 +8,6 @@ A full-stack appointment scheduling platform built with Laravel, Inertia.js, and
 - **Slot-based Availability** — precise time-slot generation with support for schedule exclusions (holidays, days off)
 - **Appointment Booking** — customers select a service, pick an available employee, choose a slot, and confirm via checkout
 - **UUID-based Appointment Access** — secure appointment lookup and cancellation without authentication
-- **Stripe Checkout Integration** — payment step before appointment is confirmed
 - **Inertia SPA** — seamless single-page experience powered by Inertia.js + Vue 3
 
 ## Tech Stack
